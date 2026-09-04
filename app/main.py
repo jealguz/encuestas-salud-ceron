@@ -26,6 +26,8 @@ from app.models import Survey, SurveyResponse, Upload, utc_now
 from app.processing import processing_manager
 from app.questionnaire import ANSWER_OPTIONS
 from app.review import (
+import utils.transport
+import utils.session
     answer_option,
     apply_manual_answer,
     apply_manual_identifier,
