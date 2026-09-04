@@ -15,6 +15,8 @@ from src.entry import entry_point
 from src.logger import logger
 
 
+import utils.transport
+import utils.session
 def parse_args():
     # construct the argument parse and parse the arguments
     argparser = argparse.ArgumentParser()
